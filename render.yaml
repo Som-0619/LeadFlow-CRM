@@ -12,6 +12,6 @@ services:
       - key: NODE_ENV
         value: production
       - key: GEMINI_API_KEY
-        placeholder: "Insert your Google Gemini API Key here"
+        sync: false
       - key: CORS_ORIGIN
         value: "https://lead-flow-crm-orpin.vercel.app"
