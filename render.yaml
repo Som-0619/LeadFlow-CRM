@@ -14,4 +14,4 @@ services:
       - key: GEMINI_API_KEY
         placeholder: "Insert your Google Gemini API Key here"
       - key: CORS_ORIGIN
-        placeholder: "Insert your Vercel frontend URL here (e.g. https://leadflow.vercel.app)"
+        value: "https://lead-flow-crm-orpin.vercel.app"
