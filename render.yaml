@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: leadflow-backend
+    env: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: PORT
+        value: "5001"
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        placeholder: "Insert your Google Gemini API Key here"
+      - key: CORS_ORIGIN
+        placeholder: "Insert your Vercel frontend URL here (e.g. https://leadflow.vercel.app)"
