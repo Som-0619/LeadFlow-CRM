@@ -1,4 +1,4 @@
-# AI-powered CRM CSV Importer (GrowEasy Assignment Solution)
+# AI-powered CRM CSV Importer
 
 A production-ready, highly scalable monorepo implementing an AI-driven CRM CSV Importer. It enables sales teams to upload any contact spreadsheet, preview key statistics, customize AI-detected mappings to match a standard CRM schema, view real-time import progress via Server-Sent Events, and review results on a professional dashboard featuring global search, sorting, filtering, and row expansion panels.
 
